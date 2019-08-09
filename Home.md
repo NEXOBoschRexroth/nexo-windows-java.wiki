@@ -81,7 +81,7 @@ Releasing the start switch will abort the tightening operation.
 <a name="Step_3_1"/></a>
 ## 3.1 Install prerequisites
 
--   To run the sample you will need Java JRE 8. Download JRE 8 installer from [https://java.com/de/download/win10.jsp](https://java.com/de/download/win10.jsp)
+-   To run the sample you will need Java JRE 8. Download JRE 8 Windows 10 installer from [https://java.com/de/download/win10.jsp](https://java.com/de/download/win10.jsp)
 
 
 <a name="Step_3_1_2"/></a>
