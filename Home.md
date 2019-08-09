@@ -56,7 +56,7 @@ You should have the following items ready before beginning the process:
    After finishing the previous steps, NEXO will be ready to send data to the java application, nexopublisher-1.0.0.jar, every time a tightening program is executed. In the next stepy you will learn how to run the java application and how to start a tightening program with NEXO. 
 
 <a name="Run"></a>
-# Step 3: Run the sample
+# Step 3: Run the Sample
 
 <a name="Step_3_1"/></a>
 ## 3.1 Install prerequisites
@@ -74,7 +74,7 @@ You should have the following items ready before beginning the process:
    `java -jar .\nexopublisher-1.0.1.jar`
 
 <a name="Test"></a>
-# Step 4: Test sample
+# Step 4: Test the Sample
 
   In order to test if the java sample is forwarding the NEXO tightening data to the Azure Cloud you will need to select and execute a simple tightening program with NEXO while the java sample is running.
 
