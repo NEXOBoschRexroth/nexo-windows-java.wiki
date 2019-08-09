@@ -1,3 +1,9 @@
+---
+| Platform       | Device       | Language     |
+| :------------- | :----------: | -----------: |
+|  Windows       | NEXO         | Java         |
+---
+
 Run a simple JAVA sample on Windows to forward NEXO data to the Azure Cloud.
 ===
 ---
