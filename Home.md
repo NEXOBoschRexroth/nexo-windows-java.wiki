@@ -40,7 +40,7 @@ You should have the following items ready before beginning the process:
 <a name="PrepareDevice"></a>
 # Step 2: Prepare your Device
 
- 1. Connect your PC to NEXO according to the images bellow: 
+ 1. Connect your computer to NEXO according to the images bellow: 
  
 	 ![https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%201.PNG](https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%201.PNG)
 ![https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%201.PNG](https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%202.PNG)
