@@ -37,10 +37,10 @@ You should have the following items ready before beginning the process:
  1. Connect your PC to NEXO according to the images bellow: 
  
 	 ![https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%201.PNG](https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%201.PNG)
-![https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%201.PNG](https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%201.PNG)
-![https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%201.PNG](https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%201.PNG)
-![https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%201.PNG](https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%201.PNG)
-![https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%201.PNG](https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%201.PNG)
+![https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%201.PNG](https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%202.PNG)
+![https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%201.PNG](https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%203.PNG)
+![https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%201.PNG](https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%204.PNG)
+![https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%201.PNG](https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%205.PNG)
 	
     *Source:  [NEXO Handbook](https://md.boschrexroth.com/modules/BRMV2PDFDownload-internet.dll/3608870EF2_AC.pdf?db=brmv2&lvid=1206234&mvid=14126&clid=20&sid=3D0FA3F4EEAE2598B1DC199A0A98DC2C.borex-tc&sch=M&id=14126,20,1206234) pg. 267-269*
  
