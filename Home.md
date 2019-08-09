@@ -44,7 +44,8 @@ You should have the following items ready before beginning the process:
     *Source:  [NEXO Handbook]((https://md.boschrexroth.com/modules/BRMV2PDFDownload-internet.dll/3608870EF2_AC.pdf?db=brmv2&lvid=1206234&mvid=14126&clid=20&sid=3D0FA3F4EEAE2598B1DC199A0A98DC2C.borex-tc&sch=M&id=14126,20,1206234)) pg. 267-269*
  
  
- 2. Second, configure NEXO to send data to the java sample (nexopublisher-1.0.0.jar from [JMayrbaeurl](https://github.com/JMayrbaeurl/azure-iotedge-boschnexo-sample)) as follow:
+
+ 2. Second, configure NEXO to send data to the HTTP server running on the java sample (nexopublisher-1.0.0.jar from [JMayrbaeurl](https://github.com/JMayrbaeurl/azure-iotedge-boschnexo-sample)) as follow:
 
      ![NexoConfiguration](https://github.com/JMayrbaeurl/azure-iotedge-boschnexo-sample/blob/master/assets/NexoConfiguration.png)
   Username: Bosch  
@@ -55,26 +56,28 @@ You should have the following items ready before beginning the process:
     *Source: https://github.com/JMayrbaeurl/azure-iotedge-boschnexo-sample*
 
 
- 3. Finally, select a tightening program on NEXO device as follow:
 
- 
+ 3. Finally, 
+Source:
 
->     - Set the program selector to the left: Select program in accordance with the selected program (basic setting: program 0) 
->                   
->     - Set the program selector to the right: Select program 99 (basic setting: counterclockwise) 
->       
->       If you make a change during a tightening process, it will only take effect in the next tightening process. Set the program selector to its center position to lock the hand-held nutrunner (switch lock). The tightening programs and jobs can be configured in the NEXO OS operating program.
-> 
-> 
-> 
-> Blockquote
-
-Blockquote
-
-Sour
-5. Test NEXO as follow
+5. Test NEXO device as follow
     
-After finishing the previous steps, NEXO will send data to the java application, nexopublisher-1.0.0.jar, every time the 
+After finishing the previous steps, NEXO will be ready to send data to the java application, nexopublisher-1.0.0.jar, every time a tightening program is executed. In order execute a tightening program with NEXO first select a tightening program on NEXO as follow:
+
+- Set the program selector to the left: Select program in accordance with the selected program (basic setting: program 0) 
+                   
+- Set the program selector to the right: Select program 99 (basic setting: counterclockwise) 
+       
+If you make a change during a tightening process, it will only take effect in the next tightening process. Set the program selector to its center position to lock the hand-held nutrunner (switch lock). The tightening programs and jobs can be configured in the NEXO OS operating program.
+
+After selecting the tightening program, the tightening program can be started as follow:
+
+- The tightening process is started using the start switch on the hand-held nutrunner.
+
+- Keep the start switch pressed until the hand-held nutrunner switches off automatically.
+Releasing the start switch will abort the tightening operation.
+    
+   *Source:  [NEXO Handbook]((https://md.boschrexroth.com/modules/BRMV2PDFDownload-internet.dll/3608870EF2_AC.pdf?db=brmv2&lvid=1206234&mvid=14126&clid=20&sid=3D0FA3F4EEAE2598B1DC199A0A98DC2C.borex-tc&sch=M&id=14126,20,1206234)) pg. 38*
 
 <a name="Build"></a>
 # Step 3: Run the sample
