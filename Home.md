@@ -75,9 +75,9 @@ You should have the following items ready before beginning the process:
 <a name="TestSampe"></a>
 # Step 4: Test sample
 
-  In order to test if the java sample is forwarding the NEXO tightening data to the azure cloud you will need to select and execute a simple tightening program with NEXO.
+  In order to test if the java sample is forwarding the NEXO tightening data to the Azure Cloud you will need to select and execute a simple tightening program with NEXO while the java sample is running.
 
-1. Select a tightening program using NEXO display and buttons. NEXO Device is delivered with a basic program (program 99) which you can use for this test. For more details how to select the program refer to [NEXO Handbook]((https://md.boschrexroth.com/modules/BRMV2PDFDownload-internet.dll/3608870EF2_AC.pdf?db=brmv2&lvid=1206234&mvid=14126&clid=20&sid=3D0FA3F4EEAE2598B1DC199A0A98DC2C.borex-tc&sch=M&id=14126,20,1206234)) pg. 38
+1. Select a tightening program using NEXO display and buttons. NEXO is delivered with a basic program (program 99) which you can use for this test. For more details how to select the program, please refer to [NEXO Handbook]((https://md.boschrexroth.com/modules/BRMV2PDFDownload-internet.dll/3608870EF2_AC.pdf?db=brmv2&lvid=1206234&mvid=14126&clid=20&sid=3D0FA3F4EEAE2598B1DC199A0A98DC2C.borex-tc&sch=M&id=14126,20,1206234)) pg. 38
 
 2.  Execute the tightening program as follow:
 
@@ -87,9 +87,7 @@ You should have the following items ready before beginning the process:
 >     Releasing the start switch will abort the tightening operation.
   
    *Source:  [NEXO Handbook]((https://md.boschrexroth.com/modules/BRMV2PDFDownload-internet.dll/3608870EF2_AC.pdf?db=brmv2&lvid=1206234&mvid=14126&clid=20&sid=3D0FA3F4EEAE2598B1DC199A0A98DC2C.borex-tc&sch=M&id=14126,20,1206234)) pg. 38*
-
-   Finally you should see in your cloud azure container the NEXO tightening data.
-
+   
 <a name="NextSteps"></a>
 # Next Steps
 
