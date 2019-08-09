@@ -48,10 +48,6 @@ You should have the following items ready before beginning the process:
  2. Second, configure NEXO to send data to the HTTP server running on the java sample (nexopublisher-1.0.0.jar from [JMayrbaeurl](https://github.com/JMayrbaeurl/azure-iotedge-boschnexo-sample)) as follow:
 
      ![NexoConfiguration](https://github.com/JMayrbaeurl/azure-iotedge-boschnexo-sample/blob/master/assets/NexoConfiguration.png)
-  Username: Bosch  
-  Password: Robert
-  Replace the IP-Adress field by your own PC IP Adress.
-  
  
     *Source: https://github.com/JMayrbaeurl/azure-iotedge-boschnexo-sample*
 
@@ -85,26 +81,17 @@ Releasing the start switch will abort the tightening operation.
 <a name="Step_3_1"/></a>
 ## 3.1 Install prerequisites
 
--   To run the sample you will need Java SE 1.8.
+-   To run the sample you will need Java JRE 8. Download JRE 8 installer from [https://java.com/de/download/win10.jsp](https://java.com/de/download/win10.jsp)
 
--   Install the prerequisite packages using command line on the device.
-
-<a name="Step_3_1_1"/></a>
-### 3.1.1  Install Java JDK 1.8 and set up environment variables
-        
-1.  For downloads and installation instructions go here: <http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html>
-       
-2.  Please make sure that the `PATH` environment variable includes the full path to the jdk1.8.x\bin directory. (Example: c:\Program Files\Java\jdk1.8.0_65)
-        
-3.  Please make sure that the `JAVA_HOME` environment variable includes the full path to the jdk1.8.x directory. (Example: JAVA_HOME=c:\Program Files\Java\jdk1.8.0_65)
-
-4.  You can test whether your PATH variable is set correctly by restarting your console and running `java -version`.
 
 <a name="Step_3_1_2"/></a>
 ## 3.2 Download and run sample
 
-1. Download java compiled sample from https://github.com/JMayrbaeurl/azure-iotedge-boschnexo-sample/releases
-nexopublisher-1.0.1.jar
+1. Download nexopublisher-1.0.1.jar from https://github.com/JMayrbaeurl/azure-iotedge-boschnexo-sample/releases
+
+2. Run the downloaded sample from the command line as follow:
+
+   `java -jar .\nexopublisher-1.0.1.jar`
 
 
 <a name="NextSteps"></a>
