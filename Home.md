@@ -52,28 +52,7 @@ You should have the following items ready before beginning the process:
     *Source: https://github.com/JMayrbaeurl/azure-iotedge-boschnexo-sample*
 
 
-
-4. Test NEXO device as follow
-    
-   After finishing the previous steps, NEXO will be ready to send data to the java application, nexopublisher-1.0.0.jar, every time a tightening program is executed. In order execute a tightening program with NEXO first select a tightening program on NEXO as follow:
-
-   "- Set the program selector to the left: Select program in accordance with the selected program (basic setting: program 0) 
-                   
-   - Set the program selector to the right: Select program 99 (basic setting: counterclockwise) 
-       
-   If you make a change during a tightening process, it will only take effect in the next tightening process. Set the program selector to its center position to lock the hand-held nutrunner (switch lock). The tightening programs and jobs can be configured in the NEXO OS operating program."
-
-   *Source:  [NEXO Handbook]((https://md.boschrexroth.com/modules/BRMV2PDFDownload-internet.dll/3608870EF2_AC.pdf?db=brmv2&lvid=1206234&mvid=14126&clid=20&sid=3D0FA3F4EEAE2598B1DC199A0A98DC2C.borex-tc&sch=M&id=14126,20,1206234)) pg. 38*
-
-
-   After selecting the tightening program, the tightening program can be started as follow:
-
-   - The tightening process is started using the start switch on the hand-held nutrunner.
-
-   - Keep the start switch pressed until the hand-held nutrunner switches off automatically.
-Releasing the start switch will abort the tightening operation.
-    
-   *Source:  [NEXO Handbook]((https://md.boschrexroth.com/modules/BRMV2PDFDownload-internet.dll/3608870EF2_AC.pdf?db=brmv2&lvid=1206234&mvid=14126&clid=20&sid=3D0FA3F4EEAE2598B1DC199A0A98DC2C.borex-tc&sch=M&id=14126,20,1206234)) pg. 38*
+   After finishing the previous steps, NEXO will be ready to send data to the java application, nexopublisher-1.0.0.jar, every time a tightening program is executed. In the next step you will learn how to run the java application. 
 
 <a name="Build"></a>
 # Step 3: Run the sample
@@ -81,7 +60,7 @@ Releasing the start switch will abort the tightening operation.
 <a name="Step_3_1"/></a>
 ## 3.1 Install prerequisites
 
--   To run the sample you will need Java JRE 8. Download JRE 8 Windows 10 installer from [https://java.com/de/download/win10.jsp](https://java.com/de/download/win10.jsp)
+-   To run the sample you will need Java JRE 8. Download the JRE 8 Windows 10 installer from [https://java.com/de/download/win10.jsp](https://java.com/de/download/win10.jsp) and run it.
 
 
 <a name="Step_3_1_2"/></a>
@@ -93,6 +72,23 @@ Releasing the start switch will abort the tightening operation.
 
    `java -jar .\nexopublisher-1.0.1.jar`
 
+<a name="TestSampe"></a>
+# Step 4: Test sample
+
+  In order to test if the java sample is forwarding the NEXO tightening data to the azure cloud you will need to select and execute a simple tightening program with NEXO.
+
+1. Select a tightening program using NEXO display and buttons. NEXO Device is delivered with a basic program (program 99) which you can use for this test. For more details how to select the program refer to [NEXO Handbook]((https://md.boschrexroth.com/modules/BRMV2PDFDownload-internet.dll/3608870EF2_AC.pdf?db=brmv2&lvid=1206234&mvid=14126&clid=20&sid=3D0FA3F4EEAE2598B1DC199A0A98DC2C.borex-tc&sch=M&id=14126,20,1206234)) pg. 38
+
+2.  Execute the tightening program as follow:
+
+  > - The tightening process is started using the start switch on the hand-held nutrunner.
+
+>   - Keep the start switch pressed until the hand-held nutrunner switches off automatically.
+>     Releasing the start switch will abort the tightening operation.
+  
+   *Source:  [NEXO Handbook]((https://md.boschrexroth.com/modules/BRMV2PDFDownload-internet.dll/3608870EF2_AC.pdf?db=brmv2&lvid=1206234&mvid=14126&clid=20&sid=3D0FA3F4EEAE2598B1DC199A0A98DC2C.borex-tc&sch=M&id=14126,20,1206234)) pg. 38*
+
+   Finally you should see in your cloud azure container the NEXO tightening data.
 
 <a name="NextSteps"></a>
 # Next Steps
