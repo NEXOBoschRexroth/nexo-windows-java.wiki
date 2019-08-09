@@ -7,7 +7,8 @@ Run a simple JAVA sample on Windows to forward NEXO data to the Azure Cloud.
 -   [Introduction](#Introduction)
 -   [Step 1: Prerequisites](#Prerequisites)
 -   [Step 2: Prepare your Device](#PrepareDevice)
--   [Step 3: Build and Run the Sample](#Build)
+-   [Step 3: Run the Sample](#Run)
+-   [Step 4: Test the Sampe](#Test)
 -   [Next Steps](#NextSteps)
 
 <a name="Introduction"/></a>
@@ -41,20 +42,20 @@ You should have the following items ready before beginning the process:
 ![https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%201.PNG](https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%201.PNG)
 ![https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%201.PNG](https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%201.PNG)
 	
-    *Source:  [NEXO Handbook]((https://md.boschrexroth.com/modules/BRMV2PDFDownload-internet.dll/3608870EF2_AC.pdf?db=brmv2&lvid=1206234&mvid=14126&clid=20&sid=3D0FA3F4EEAE2598B1DC199A0A98DC2C.borex-tc&sch=M&id=14126,20,1206234)) pg. 267-269*
+    *Source:  [NEXO Handbook](https://md.boschrexroth.com/modules/BRMV2PDFDownload-internet.dll/3608870EF2_AC.pdf?db=brmv2&lvid=1206234&mvid=14126&clid=20&sid=3D0FA3F4EEAE2598B1DC199A0A98DC2C.borex-tc&sch=M&id=14126,20,1206234) pg. 267-269*
  
  
 
  2. Second, configure NEXO to send data to the HTTP server running on the java sample (nexopublisher-1.0.0.jar from [JMayrbaeurl](https://github.com/JMayrbaeurl/azure-iotedge-boschnexo-sample)) as follow:
 
-     ![NexoConfiguration](https://github.com/JMayrbaeurl/azure-iotedge-boschnexo-sample/blob/master/assets/NexoConfiguration.png)
+     ![NexoConfiguration](https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%20HTTP%20Settings%201.png)
  
-    *Source: https://github.com/JMayrbaeurl/azure-iotedge-boschnexo-sample*
+    *Adapted from: https://github.com/JMayrbaeurl/azure-iotedge-boschnexo-sample*
 
 
-   After finishing the previous steps, NEXO will be ready to send data to the java application, nexopublisher-1.0.0.jar, every time a tightening program is executed. In the next step you will learn how to run the java application. 
+   After finishing the previous steps, NEXO will be ready to send data to the java application, nexopublisher-1.0.0.jar, every time a tightening program is executed. In the next stepy you will learn how to run the java application and how to start a tightening program with NEXO. 
 
-<a name="Build"></a>
+<a name="Run"></a>
 # Step 3: Run the sample
 
 <a name="Step_3_1"/></a>
@@ -72,7 +73,7 @@ You should have the following items ready before beginning the process:
 
    `java -jar .\nexopublisher-1.0.1.jar`
 
-<a name="TestSampe"></a>
+<a name="Test"></a>
 # Step 4: Test sample
 
   In order to test if the java sample is forwarding the NEXO tightening data to the Azure Cloud you will need to select and execute a simple tightening program with NEXO while the java sample is running.
@@ -86,7 +87,7 @@ You should have the following items ready before beginning the process:
 >   - Keep the start switch pressed until the hand-held nutrunner switches off automatically.
 >     Releasing the start switch will abort the tightening operation.
   
-   *Source:  [NEXO Handbook]((https://md.boschrexroth.com/modules/BRMV2PDFDownload-internet.dll/3608870EF2_AC.pdf?db=brmv2&lvid=1206234&mvid=14126&clid=20&sid=3D0FA3F4EEAE2598B1DC199A0A98DC2C.borex-tc&sch=M&id=14126,20,1206234)) pg. 38*
+   *Source:  [NEXO Handbook](https://md.boschrexroth.com/modules/BRMV2PDFDownload-internet.dll/3608870EF2_AC.pdf?db=brmv2&lvid=1206234&mvid=14126&clid=20&sid=3D0FA3F4EEAE2598B1DC199A0A98DC2C.borex-tc&sch=M&id=14126,20,1206234) pg. 38*
    
 <a name="NextSteps"></a>
 # Next Steps
