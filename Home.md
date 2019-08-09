@@ -71,7 +71,9 @@ You should have the following items ready before beginning the process:
 
 2. Run the downloaded sample from the command line as follow:
 
-   `java -jar .\nexopublisher-1.0.1.jar`
+   `java -D"nexopublisher_protocol"=MQTT -D"nexopublisher_connectionString"="[Insert your IoT Hub connection string for the device here]"`
+
+   *Source:[https://github.com/JMayrbaeurl/azure-iotedge-boschnexo-sample](https://github.com/JMayrbaeurl/azure-iotedge-boschnexo-sample)*
 
 <a name="Test"></a>
 # Step 4: Test the Sample
