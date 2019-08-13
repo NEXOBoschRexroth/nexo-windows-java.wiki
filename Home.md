@@ -33,8 +33,8 @@ This document describes how to run a simple JAVA sample on Windows in order to f
 You should have the following items ready before beginning the process:
 
 -   [Prepare your development environment][setup-devbox-windows]
--   [Setup your IoT hub][lnk-setup-iot-hub]
--   [Provision your device and get its credentials][lnk-manage-iot-hub]
+-   [Setup your IoT hub](https://github.com/Azure/azure-iot-device-ecosystem/blob/master/setup_iothub.md)
+-   [Provision your device and get its credentials](https://github.com/Azure/azure-iot-device-ecosystem/blob/master/manage_iot_hub.md)
 -   [NEXO device]([https://www.boschrexroth.com/de/de/produkte/direkteinstieg?cat=Tightening-System-Catalog&p=g306482#main-content](https://www.boschrexroth.com/de/de/produkte/direkteinstieg?cat=Tightening-System-Catalog&p=g306482#main-content))
 
 <a name="PrepareDevice"></a>
