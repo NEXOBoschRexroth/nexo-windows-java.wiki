@@ -35,7 +35,7 @@ You should have the following items ready before beginning the process:
 -   [Prepare your development environment][setup-devbox-windows]
 -   [Setup your IoT hub](https://github.com/Azure/azure-iot-device-ecosystem/blob/master/setup_iothub.md)
 -   [Provision your device and get its credentials](https://github.com/Azure/azure-iot-device-ecosystem/blob/master/manage_iot_hub.md)
--   [NEXO device]([https://www.boschrexroth.com/de/de/produkte/direkteinstieg?cat=Tightening-System-Catalog&p=g306482#main-content](https://www.boschrexroth.com/de/de/produkte/direkteinstieg?cat=Tightening-System-Catalog&p=g306482#main-content))
+-   [NEXO device](https://www.boschrexroth.com/de/de/produkte/direkteinstieg?cat=Tightening-System-Catalog&p=g306482#main-content)
 
 <a name="PrepareDevice"></a>
 # Step 2: Prepare your Device
@@ -48,7 +48,7 @@ You should have the following items ready before beginning the process:
 ![https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%201.PNG](https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%204.PNG)
 ![https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%201.PNG](https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%205.PNG)
 	
-    *Source:  [NEXO Handbook](https://md.boschrexroth.com/modules/BRMV2PDFDownload-internet.dll/3608870EF2_AC.pdf?db=brmv2&lvid=1206234&mvid=14126&clid=20&sid=3D0FA3F4EEAE2598B1DC199A0A98DC2C.borex-tc&sch=M&id=14126,20,1206234) pg. 267-269*
+    *Source:  [NEXO Handbook](https://github.com/NEXOBoschRexroth/Nexo-BCX19/blob/master/3608870EF2_AC.pdf) pg. 267-269*
  
  
 
@@ -86,7 +86,7 @@ You should have the following items ready before beginning the process:
 
   In order to test if the java sample is forwarding the NEXO tightening data to the Azure Cloud you will need to select and execute a simple tightening program with NEXO while the java sample is running.
 
-1. Select a tightening program using NEXO display and buttons. NEXO is delivered with a basic program (program 99) which you can use for this test. For more details how to select the program, please refer to [NEXO Handbook](https://md.boschrexroth.com/modules/BRMV2PDFDownload-internet.dll/3608870EF2_AC.pdf?db=brmv2&lvid=1206234&mvid=14126&clid=20&sid=3D0FA3F4EEAE2598B1DC199A0A98DC2C.borex-tc&sch=M&id=14126,20,1206234) pg. 38
+1. Select a tightening program using NEXO display and buttons. NEXO is delivered with a basic program (program 99) which you can use for this test. For more details how to select the program, please refer to [NEXO Handbook](https://github.com/NEXOBoschRexroth/Nexo-BCX19/blob/master/3608870EF2_AC.pdf) pg. 38
 
 2.  Execute the tightening program as follow:
 
@@ -95,7 +95,7 @@ You should have the following items ready before beginning the process:
 >   - Keep the start switch pressed until the hand-held nutrunner switches off automatically.
 >     Releasing the start switch will abort the tightening operation.
   
-   *Source:  [NEXO Handbook](https://md.boschrexroth.com/modules/BRMV2PDFDownload-internet.dll/3608870EF2_AC.pdf?db=brmv2&lvid=1206234&mvid=14126&clid=20&sid=3D0FA3F4EEAE2598B1DC199A0A98DC2C.borex-tc&sch=M&id=14126,20,1206234) pg. 38*
+   *Source:  [NEXO Handbook](https://github.com/NEXOBoschRexroth/Nexo-BCX19/blob/master/3608870EF2_AC.pdf) pg. 38*
    
 <a name="NextSteps"></a>
 # Next Steps
