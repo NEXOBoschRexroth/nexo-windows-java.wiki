@@ -1,7 +1,7 @@
 ---
-| Platform       | Device       | Language     |
-| :------------- | :----------: | -----------: |
-|  Windows       | NEXO         | Java         |
+| Platform       | Device       |Language     |
+| :-------------: | :----------: | :-----------: |
+|  Windows (for NexoPublisher only)       | NEXO         | Java (for NexoPublisher only)         |
 ---
 
 Run a simple JAVA sample on Windows to forward NEXO data to the Azure Cloud.
@@ -14,7 +14,7 @@ Run a simple JAVA sample on Windows to forward NEXO data to the Azure Cloud.
 -   [Step 1: Prerequisites](#Prerequisites)
 -   [Step 2: Prepare your Device](#PrepareDevice)
 -   [Step 3: Run the Sample](#Run)
--   [Step 4: Test the Sampe](#Test)
+-   [Step 4: Test the Sample](#Test)
 -   [Next Steps](#NextSteps)
 
 <a name="Introduction"/></a>
@@ -22,10 +22,17 @@ Run a simple JAVA sample on Windows to forward NEXO data to the Azure Cloud.
 
 **About this document**
 
-This document describes how to run a simple JAVA sample on Windows in order to forward a received NEXO data to the Azure Cloud. This multi-step process includes:
--   Configuring Azure IoT Hub
--   Registering your IoT device
--   Build and deploy Azure IoT SDK
+This document describes how to run a simple JAVA (NexoPublisher.jar) sample on a Windows computer. NexoPublisher JAVA application can receive NEXO data and forward it to the Azure Cloud as illustrated in the image bellow:
+
+![https://github.com/JMayrbaeurl/azure-iotedge-boschnexo-sample/blob/master/assets/nexoBidirectArchitecture.png](https://github.com/JMayrbaeurl/azure-iotedge-boschnexo-sample/blob/master/assets/nexoBidirectArchitecture.png)
+
+. This multi-step process includes:
+
+-   [Configuring Azure IoT Hub](https://github.com/Azure/azure-iot-device-ecosystem/blob/master/setup_iothub.md)
+-   [Registering your IoT device](https://github.com/Azure/azure-iot-device-ecosystem/blob/master/setup_iothub.md)
+-   [Preparing your Device](#PrepareDevice)
+-   [Running the Sample](#Run)
+-   [Testing the Sample](#Test)
 
 <a name="Prerequisites"></a>
 # Step 1: Prerequisites
